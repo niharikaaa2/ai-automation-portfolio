@@ -24,5 +24,5 @@ GenAI builder. Building RAG systems, n8n workflows, and strategic AI research.
 ## Links
 
 - GitHub: github.com/niharikaaa2
-- LinkedIn: [your LinkedIn]
+- LinkedIn: https://www.linkedin.com/in/niharika-gouda-a8049b261/
 
